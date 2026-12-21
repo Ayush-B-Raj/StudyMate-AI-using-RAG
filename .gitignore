@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# React
+node_modules/
+dist/
+build/
+
+# Backend storage
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db

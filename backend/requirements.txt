@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+python-dotenv
+sqlalchemy
+langchain
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+python-docx
+langchain-text-splitters

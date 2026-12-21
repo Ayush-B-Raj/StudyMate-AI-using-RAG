@@ -1,0 +1,43 @@
+.study-page { max-width: 1050px; }
+.study-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 24px; margin: 0 0 20px; }
+.study-section-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.study-section-header h2 { margin: 0; font-size: 17px; }
+.study-section-header p, .study-hint, .selection-count { font-size: 12px; color: var(--muted); line-height: 1.6; }
+.study-section-header p { margin: 6px 0 0; }
+.study-document-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; max-height: 300px; overflow-y: auto; padding: 3px; }
+.study-document-list .empty-state { grid-column: 1/-1; }
+.study-document { display: flex; align-items: center; gap: 11px; padding: 13px; border: 1px solid var(--border); background: var(--bg); border-radius: 9px; cursor: pointer; }
+.study-document.selected, .quiz-option.selected { border-color: var(--accent); background: rgba(144,116,245,.10); }
+.study-document input, .quiz-option input { accent-color: var(--accent); flex-shrink: 0; width: 17px; height: 17px; }
+.study-document div { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.study-document strong { font-size: 13px; overflow-wrap: anywhere; }
+.study-document small { color: var(--muted); font-size: 11px; }
+.study-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; margin: 20px 0; }
+.study-controls label { display: flex; flex-direction: column; gap: 8px; font-size: 12px; color: var(--muted); }
+.study-controls select { font: inherit; padding: 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); color: var(--text); }
+.study-page button:disabled, .material-menu:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+.study-error { border-radius: 9px; color: var(--text); border: 1px solid #eb7185; background: rgba(235,113,133,.1); padding: 13px; margin: 15px 0; font-size: 13px; }
+.study-spin { animation: study-spin 1s linear infinite; }
+@keyframes study-spin { to { transform: rotate(360deg); } }
+.study-progress { width: 100%; height: 10px; accent-color: var(--accent); margin: 8px 0 18px; }
+.quiz-question { border: 0; padding: 17px 0; margin: 12px 0; min-width: 0; border-bottom: 1px solid var(--border); }
+.quiz-question legend { font-weight: 700; font-size: 15px; padding: 0; line-height: 1.6; }
+.quiz-options { display: grid; gap: 8px; }
+.quiz-option { display: flex; gap: 10px; align-items: center; border: 1px solid var(--border); background: var(--bg); border-radius: 8px; padding: 11px; cursor: pointer; font-size: 13px; overflow-wrap: anywhere; }
+.quiz-option span { flex: 1; }
+.quiz-option small { color: var(--muted); font-size: 11px; }
+.quiz-option.correct { border-color: #42c994; background: rgba(66,201,148,.12); }
+.quiz-option.incorrect { border-color: #eb7185; background: rgba(235,113,133,.12); }
+.quiz-explanation { color: var(--muted); font-size: 13px; line-height: 1.7; margin-bottom: 0; }
+.quiz-score { padding: 23px; margin-bottom: 20px; display: flex; flex-direction: column; align-items: center; border: 1px solid #42c994; border-radius: 12px; background: rgba(66,201,148,.09); }
+.quiz-score strong { color: var(--text); font-size: 36px; }
+.quiz-score span { color: var(--muted); margin-top: 5px; font-size: 13px; }
+.revision-card { width: 100%; min-height: 270px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 24px; padding: 35px; border: 1px solid var(--accent); border-radius: 16px; background: var(--surface-2); color: var(--text); cursor: pointer; transition: background .2s; }
+.revision-card.flipped { background: rgba(144,116,245,.16); }
+.revision-card span { color: var(--accent-light); font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+.revision-card strong { font-size: clamp(18px,3vw,25px); line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.revision-card small { color: var(--muted); }
+.flashcard-navigation { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.delete-btn { color: #eb7185; }
+.delete-btn:hover { color: #eb7185; background: rgba(235,113,133,.12); }
+@media(max-width:700px) { .study-panel { padding: 16px; } .study-document-list { grid-template-columns: 1fr; } .revision-card { padding: 22px; } .quiz-option { align-items: start; flex-wrap: wrap; } }

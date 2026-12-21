@@ -1,0 +1,365 @@
+
+.ai-tutor-page {
+  color: var(--text);
+  width: 100%;
+}
+
+.tutor-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 15px;
+}
+
+.tutor-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #9b82f7;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.tutor-heading h1 {
+  font-size: 27px;
+  margin: 9px 0 5px;
+}
+
+.tutor-heading p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 13px;
+}
+
+.tutor-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.tutor-workspace {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  height: min(680px, calc(100vh - 190px));
+  min-height: 480px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.tutor-sidebar {
+  padding: 20px 12px;
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.tutor-sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 10px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.document-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 10px;
+  margin-bottom: 5px;
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 12px;
+}
+
+.document-option span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.document-option:hover,
+.document-option.active {
+  background: rgba(145, 115, 245, 0.13);
+  color: #a891ff;
+}
+
+.document-count {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 25px;
+  padding: 10px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.chat-panel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.chat-header-icon,
+.message-avatar {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: rgba(145, 115, 245, 0.15);
+  color: #a891ff;
+  border-radius: 11px;
+}
+
+.chat-header h3 {
+  margin: 0 0 4px;
+  font-size: 13px;
+}
+
+.chat-header p {
+  margin: 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.message-row.user {
+  flex-direction: row-reverse;
+}
+
+.message-row.user .message-avatar {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.message-content {
+  max-width: 82%;
+  min-width: 0;
+}
+
+.message-row.user .message-content {
+  text-align: right;
+}
+
+.message-author {
+  margin-bottom: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.message-bubble {
+  padding: 13px 15px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px 13px 13px 13px;
+  font-size: 13px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.message-row.user .message-bubble {
+  background: rgba(145, 115, 245, 0.13);
+  border-color: rgba(145, 115, 245, 0.25);
+  border-radius: 13px 4px 13px 13px;
+}
+
+.message-sources {
+  margin-top: 12px;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 11px;
+  text-align: left;
+}
+
+.message-sources strong {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.source-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  color: var(--muted);
+}
+
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.spin {
+  animation: tutor-spin 1s linear infinite;
+}
+
+@keyframes tutor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.chat-input-area {
+  padding: 15px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.chat-input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 9px 10px 9px 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.chat-input-box textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 0;
+}
+
+.chat-input-box textarea::placeholder {
+  color: var(--muted);
+}
+
+.send-button {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #8063e9;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.send-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.input-hint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.tutor-error {
+  margin: 0 20px 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef7777;
+  font-size: 12px;
+}
+
+@media (max-width: 750px) {
+  .tutor-workspace {
+    grid-template-columns: 1fr;
+    height: 680px;
+  }
+
+  .tutor-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .tutor-sidebar-title {
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  .document-option {
+    width: auto;
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  .document-count {
+    display: none;
+  }
+
+  .chat-messages {
+    padding: 15px 10px;
+  }
+
+  .chat-input-area {
+    padding: 12px;
+  }
+
+  .message-content {
+    max-width: 88%;
+  }
+}
